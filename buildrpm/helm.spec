@@ -1,4 +1,4 @@
-{{{$version := printf "%s.%s.%s" .major .minor .patch}}}
+{{{$version := printf "%s.%s.%s" .major .minor .patch}}}{{{/* Use the upstream tag captures for the RPM version and initial changelog entry. */}}}
 %if 0%{?with_debug}
 # https://bugzilla.redhat.com/show_bug.cgi?id=995136#c12
 %global _dwz_low_mem_die_limit 0
